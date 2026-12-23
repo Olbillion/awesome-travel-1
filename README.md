@@ -207,3 +207,4 @@ Helpful immigration guides for safe and popular travel destinations. Includes vi
 
 Here are various tools, apps, and websites to make your travels easier.
 
+- **[eSIM Phone Check](https://100sim.app/esim-compatible-phones/):** Which iPhone, Samsung, Pixel, Xiaomi, Huawei and OPPO models support eSIM, with manufacturer sources and check dates.
